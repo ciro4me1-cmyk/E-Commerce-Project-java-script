@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hal Arag | Cart </title>
+    <link rel="stylesheet" href="../main.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/cart.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <div class="container">
+                <nav class="navbar">
+                    <a href="#" class="toggle-button">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </a>
+                    <div class="logo-img">
+                        <img src="../image/logo eccomrce hal arag-01.png" alt="">
+                    </div>
+                    <div class="nav-link">
+                        <ul class="links">
+                            <li><a href="../index.html">Home</a></li>
+                            <li><a href="product.html">Product</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <!-- <li><a href="#">cart</a></li> -->
+                        </ul>
+                    </div>
+                    <button class="cart-btn" id="cartBtn">
+                        <a href="cart.html">
+                            <img src="../image/shopping-cart (1).png" alt="imag cart">
+                            <span class="cart-count" id="cartCount">0</span>
+                        </a>
+                    </button>
+                    <div class="auth-section" id="authSection">
+                        <div id="navbar">
+                            <div class="user">
+                                <img src="../image/user (1).png" alt="" class="userImage">
+                                <span id="welcomeUser"></span>
+                            </div>
+                            <button id="authBtn"></button>
+                        </div>
+                        <div class="login">
+                            <a href="login.html" class="login-btn">Login</a>
+                        </div>
+                        <button class="sign-in-btn" id="signInBtn">
+                            <a href="register.html" class="SingUp">SignUp</a>
+                        </button>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="modal container" id="cartModal">
+        <div class="modal-content ">
+            <h2>Shopping Cart</h2>
+
+            <div id="cartItems" class="cart-items">
+                <!-- Cart items will be inserted here -->
+            </div>
+
+            <div class="cart-empty">
+                <p class="empty">Your cart is empty. </p>
+                <button>
+                    <a href="product.html" class="shop-now-btn">Shopping Now</a>
+                </button>
+            </div>
+
+            <div class="cart-total">
+                <span class="Total">Total:</span>
+                <span id="cartTotal"> $0.00 </span>
+                <div class="checkout">
+
+                    <button class="checkout-btn" id="checkoutBtn">
+                        <a href="checkout.html">Proceed to Checkout</a>
+                    </button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer">
+            <div class="container footer-grid">
+                <div class="footer-products">
+                    <h3>Products</h3>
+                    <ul>
+                        <li><a href="#">Shoes</a></li>
+                        <li><a href="#">Tshirt </a></li>
+                        <li><a href="#">clock</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-right">
+                    <h3>Company Name</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="social-media">
+                    <h3>Social Media</h3>
+                    <div class="icon-social-media">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-tiktok"></i>
+                        <i class="fa-brands fa-youtube"></i>
+                    </div>
+                    <p>Follow us on social media</p>
+
+                </div>
+                <div class="footer-middle">
+                    <form action="">
+                        <input type="text" placeholder="Search...">
+                        <button type="submit">Search</button>
+                    </form>
+                    <img src="../image/logo eccomrce hal arag-03.png" alt="">
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>Copyright © 2021 HalArag ecommerce. All rights reserved.</p>
+            </div>
+    </footer>
+
+</body>
+<!-- <script src="script.js"></script> -->
+<script src="../js/cart.js"></script>
+<script src="../js/script.js"></script>
+
+
+</html>

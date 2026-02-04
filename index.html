@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hal Arag E-commerce </title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
+
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <div class="container">
+                <nav class="navbar">
+                    <a href="#" class="toggle-button">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </a>
+                    <div class="logo-img">
+                        <img src="image/logo eccomrce hal arag-01.png" alt="">
+                    </div>
+                    <div class="nav-link">
+                        <ul class="links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="html/product.html">Product</a></li>
+                            <li><a href="html/about.html">About</a></li>
+                            <!-- <li><a href="#">cart</a></li> -->
+                        </ul>
+                    </div>
+                    <button class="cart-btn" id="cartBtn">
+                        <a href="html/cart.html">
+                            <img src="image/shopping-cart (1).png" alt="imag cart" class="cart-icon">
+                            <span class="cart-count" id="cartCount">0</span>
+                        </a>
+                    </button>
+                    <div class="auth-section" id="authSection">
+                        <div id="navbar">
+                            <div class="user">
+                                <img src="image/user (1).png" alt="" class="userImage">
+                                <span id="welcomeUser"></span>
+                            </div>
+                            <button id="authBtn"></button>
+                        </div>
+                        <div class="login">
+                            <a href="html/login.html" class="login-btn">Login</a>
+                        </div>
+                        <button class="sign-in-btn" id="signInBtn">
+                            <a href="html/register.html" class="SingUp">SignUp</a>
+                        </button>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <section class="hero">
+        <img src="image/46df8876863eef00b5f94138fd807552.jpg" alt="" class="hero-image">
+        <div class="header-title">
+            <h1> Welcome </h1>
+            <h3>to Hal Arag E-commerce</h3>
+            <p>Order now and get it now</p>
+            <a href="#" class="shop-now-btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- <div class="container"> -->
+    <section class="products-section">
+        <h2 class="section-title"> Top Products</h2>
+        <div class="product-row">
+            <button class="nav-button left" onclick="scrollLeftSection('productsGrid')">
+                &#8249;
+            </button>
+            <div class="products-grid" id="productsGrid">
+
+            </div>
+            <button class="nav-button right" onclick="scrollRightSection('productsGrid')">
+                &#8250;
+            </button>
+        </div>
+    </section>
+    <!-- </div> -->
+
+
+
+    <div class="testimonials-section">
+        <header class="section-header">
+            <h1>What Clients Say</h1>
+        </header>
+
+        <div class="owl-carousel owl-theme testimonials-container">
+            <!-- JavaScript ayaa dynamically ku shubi doonaa testimonials-ka halkan -->
+        </div>
+
+        <!-- Navigation buttons (optional) -->
+        <div class="custom-nav">
+            <button class="prev-btn">&#8592;</button>
+            <button class="next-btn">&#8594;</button>
+        </div>
+    </div>
+
+
+
+    <footer>
+        <div class="footer">
+            <div class="container footer-grid">
+                <div class="footer-products">
+                    <h3>Products</h3>
+                    <ul>
+                        <li><a href="#">Shoes</a></li>
+                        <li><a href="#">Tshirt </a></li>
+                        <li><a href="#">clock</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-right">
+                    <h3>Company Name</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="social-media">
+                    <h3>Social Media</h3>
+                    <div class="icon-social-media">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-tiktok"></i>
+                        <i class="fa-brands fa-youtube"></i>
+                    </div>
+                    <p>Follow us on social media</p>
+
+                </div>
+                <div class="footer-middle">
+                    <form action="">
+                        <input type="text" placeholder="Search...">
+                        <button type="submit">Search</button>
+                    </form>
+                    <img src="image/logo eccomrce hal arag-03.png" alt="">
+                </div>
+
+
+
+
+            </div>
+
+            <div class="copyright">
+                <p>Copyright © 2021 HalArag ecommerce. All rights reserved.</p>
+            </div>
+    </footer>
+
+    <!--   *****   JQuery Link   *****   -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+
+    <!--   *****   Owl Carousel js Link  *****  -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+    <script src="js/script.js"></script>
+    <script src="js/login.js"></script>
+</body>
+
+</html>
